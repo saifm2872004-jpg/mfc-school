@@ -1,0 +1,605 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="ar">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <meta content="#163262" name="theme-color"/>
+  <meta content="Modern Future for Computer (MFC) is a learning community focused on curiosity, technology and tomorrow. Explore our programs, school life and admissions." name="description"/>
+  <title>
+   مستقبلك يبدأ من هنا | MFC - مدرسة المستقبل الحديثة للحاسبات
+  </title>
+  <link href="https://fonts.googleapis.com" rel="preconnect"/>
+  <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&amp;family=Outfit:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+  <link href="css/style.css" rel="stylesheet"/>
+ <style id="mfc-training-styles">
+#training .training-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px;margin-top:36px;align-items:stretch}
+#training .training-card{min-width:0;overflow:hidden;border:1px solid #16326220;border-top:3px solid var(--gold,#d3ac57);border-radius:20px;background:#fff;box-shadow:0 12px 36px #16326212;transition:box-shadow .3s,border-color .3s;display:flex;flex-direction:column}
+#training .training-card:hover{box-shadow:0 18px 40px #16326222;border-color:var(--gold,#d3ac57)}
+#training .training-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;padding:12px;background:#eef2f7}
+#training .training-photo{display:grid;place-items:center;position:relative;overflow:hidden;aspect-ratio:4/5;border-radius:12px;background:#1632620d;border:0;padding:0;cursor:zoom-in;width:100%;min-width:0}
+#training .training-photo img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .45s ease}
+#training .training-photo:hover img{transform:scale(1.045)}
+#training .training-photo:focus-visible{outline:3px solid var(--gold,#d3ac57);outline-offset:2px}
+#training .training-zoom{position:absolute;bottom:8px;inset-inline-end:8px;background:#163262d9;color:white;border-radius:50%;width:32px;height:32px;display:grid;place-items:center;pointer-events:none}
+#training .training-copy{padding:24px 26px 28px;flex:1;color:#163262}
+#training .training-copy h3{font-size:clamp(19px,2vw,25px);line-height:1.5;margin:0 0 12px;color:#163262;font-weight:800}
+#training .training-copy h3:after{content:'';display:block;width:42px;height:3px;background:var(--gold,#d3ac57);margin-top:12px;border-radius:3px}
+#training .training-copy p{font-size:15px;line-height:1.95;margin:0;color:#465873;white-space:pre-line}
+#training .training-dialog{position:fixed;inset:0;margin:auto;width:min(92vw,1000px);max-width:92vw;max-height:92vh;padding:42px 12px 12px;border:0;border-radius:15px;background:#102544;color:white;overflow:auto;z-index:10000}
+#training .training-dialog::backdrop{background:#071528dd}
+#training .training-dialog img{display:block;width:auto;height:auto;max-width:100%;max-height:calc(85vh - 42px);object-fit:contain;margin:auto}
+#training .training-close{position:absolute;top:5px;inset-inline-end:10px;border:0;background:transparent;color:white;font-size:30px;line-height:32px;cursor:pointer}
+@media(max-width:760px){#training .training-cards{grid-template-columns:1fr;gap:20px;margin-top:24px}#training .training-copy{padding:20px}#training .training-pair{gap:8px;padding:9px}}
+@media(prefers-reduced-motion:reduce){#training .training-card,#training .training-photo img{transition:none}#training .training-photo:hover img{transform:none}}
+</style>
+ </head>
+ <body data-page="news">
+  <a class="skip" href="#main">
+   Skip to content
+  </a>
+  <div aria-hidden="true" id="preloader">
+   <div class="loader-inner">
+    <div class="loader-mark">
+     MFC
+     <span>
+      .
+     </span>
+    </div>
+    <div class="loader-line">
+    </div>
+   </div>
+  </div>
+  <div aria-hidden="true" id="progress">
+  </div>
+  <header class="site-header" id="header">
+   <div class="nav-shell">
+    <a aria-label="MFC home" class="brand" href="index.html">
+     <span aria-hidden="true" class="brand-symbol">
+     </span>
+     <span>
+      <span class="brand-name">
+       MFC
+       <span>
+        .
+       </span>
+      </span>
+      <span class="brand-sub">
+       مدرسة المستقبل الحديثة للحاسبات
+      </span>
+     </span>
+    </a>
+    <nav aria-label="التنقل الرئيسي" class="desktop-nav">
+     <a href="index.html">
+      الرئيسية
+     </a>
+     <a href="about.html">
+      من نحن
+     </a>
+     <a href="departments.html">
+      الأقسام
+     </a>
+     <a href="features.html">
+      مميزات المدرسة
+     </a>
+     <a href="news.html">
+      مستقبلك يبدأ من هنا
+     </a>
+     <a href="gallery.html">معرض الصور</a>
+     <a href="contact.html">
+      تواصل معنا
+     </a>
+    </nav>
+    <div class="nav-actions">
+     <button aria-label="Switch to English" class="lang-btn" id="langSwitch">
+      EN
+     </button>
+     <a class="btn btn-gold nav-apply magnetic" href="contact.html">
+      قدم الآن
+      <span aria-hidden="true" class="arrow">
+       ↗
+      </span>
+     </a>
+     <button aria-expanded="false" aria-label="فتح القائمة" class="menu-toggle" id="menuToggle">
+      <span>
+      </span>
+      <span>
+      </span>
+     </button>
+    </div>
+   </div>
+   <nav aria-label="تنقل الهاتف" class="mobile-nav" id="mobileNav">
+    <a href="index.html">
+     الرئيسية
+    </a>
+    <a href="about.html">
+     من نحن
+    </a>
+    <a href="departments.html">
+     الأقسام
+    </a>
+    <a href="features.html">
+     مميزات المدرسة
+    </a>
+    <a href="news.html">
+     مستقبلك يبدأ من هنا
+    </a>
+    <a href="gallery.html">معرض الصور</a>
+    <a href="contact.html">
+     تواصل معنا
+    </a>
+   </nav>
+  </header>
+  <main id="main" tabindex="-1">
+<div class="page-enter future-page">
+ <section class="page-hero"><div class="static-style-4 page-hero-image"></div><div class="page-hero-shade"></div><div class="container page-hero-content"><span class="eyebrow">MFC / خطوتك نحو الغد</span><h1>مستقبلك يبدأ من هنا</h1><p>اكتشف رحلتك التعليمية، وطوّر مهاراتك، وابدأ خطواتك نحو المستقبل.</p></div></section>
+ <div class="future-jump"><nav class="container" aria-label="أقسام مستقبلك"><a href="#journey">رحلة الطالب<span aria-hidden="true">↗</span></a><a href="#success">قصص النجاح<span aria-hidden="true">↗</span></a><a href="#training">التدريب العملي<span aria-hidden="true">↗</span></a><a href="#admission-guide">الشروط والأوراق المطلوبة للتقديم<span aria-hidden="true">↗</span></a></nav></div>
+ <section id="journey" class="section future-section"><div class="container"><div class="reveal"><span class="eyebrow">01 / MFC</span><h2 class="section-title">رحلة الطالب</h2><p class="section-copy">مسار مقترح يساعدك على تصور مراحل رحلتك التعليمية.</p></div><div class="future-timeline"><article class="future-step reveal"><span>01</span><h3>اختيار التخصص</h3><p>تعرّف على الأقسام واختر المسار المناسب لاهتماماتك.</p></article><article class="future-step reveal"><span>02</span><h3>بناء الأساس</h3><p>اكتسب المعرفة الأساسية والمهارات التقنية.</p></article><article class="future-step reveal"><span>03</span><h3>التطبيق والتطوير</h3><p>حوّل ما تتعلمه إلى تجارب ومشروعات تطبيقية.</p></article><article class="future-step reveal"><span>04</span><h3>الاستعداد للمستقبل</h3><p>استكشف مسارات التعليم والعمل وفق مؤهلاتك.</p></article></div><a class="text-link reveal" href="departments.html">استكشف الأقسام <span class="arrow">↗</span></a></div></section>
+ <section id="success" class="section future-section future-tinted"><div class="container"><div class="reveal"><span class="eyebrow">02 / MFC</span><h2 class="section-title">قصص النجاح</h2><p class="section-copy">مساحة مخصصة لعرض قصص الطلاب والخريجين وإنجازاتهم الحقيقية بعد توفيرها واعتمادها.</p></div><div class="future-stories"><article class="future-story reveal"><span class="future-num">01</span><h3>من فكرة إلى مشروع</h3><p>نماذج المشروعات الطلابية التي يمكن عرضها بعد اعتمادها.</p></article><article class="future-story reveal"><span class="future-num">02</span><h3>مهارات تصنع الفرق</h3><p>مساحة لتجارب الطلاب وتطور مهاراتهم.</p></article><article class="future-story reveal"><span class="future-num">03</span><h3>خطوات نحو الإنجاز</h3><p>مساحة لتوثيق إنجازات الخريجين بعد التحقق منها.</p></article></div><p class="future-note">المحتوى الحالي توضيحي، وليس قصص نجاح موثقة.</p></div></section>
+ <section id="training" class="section future-section"><div class="container"><div class="reveal"><span class="eyebrow">03 / MFC</span><h2 class="section-title">التدريب العملي</h2></div><div class="training-cards"><article class="training-card reveal"><div class="training-pair"><button type="button" class="training-photo" aria-label="تكبير الصورة: فني معمل وتحاليل كيميائية - 1"><img src="img/training/section-01-1.jpeg" width="1200" height="1600" alt="فني معمل وتحاليل كيميائية - 1" loading="lazy" decoding="async"><span class="training-zoom" aria-hidden="true"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5"/></svg></span></button><button type="button" class="training-photo" aria-label="تكبير الصورة: فني معمل وتحاليل كيميائية - 2"><img src="img/training/section-01-2.jpeg" width="1200" height="1600" alt="فني معمل وتحاليل كيميائية - 2" loading="lazy" decoding="async"><span class="training-zoom" aria-hidden="true"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5"/></svg></span></button></div><div class="training-copy"><h3>فني معمل وتحاليل كيميائية</h3><p>بعض الصور من الدراسة العملية لقسم فني معمل وتحاليل كيميائية، حيث يكتسب الطلاب مهارات التعامل مع الأدوات المعملية، وإجراء التجارب والتحاليل الأساسية، والتعرّف على أساليب القياس والفحص داخل بيئة تعليمية عملية تساعدهم على تنمية الدقة والانضباط والمهارات الفنية اللازمة لسوق العمل.</p></div></article><article class="training-card reveal"><div class="training-pair"><button type="button" class="training-photo" aria-label="تكبير الصورة: حاسب آلي وصيانة شبكات - 1"><img src="img/training/section-02-1.jpeg" width="1600" height="720" alt="حاسب آلي وصيانة شبكات - 1" loading="lazy" decoding="async"><span class="training-zoom" aria-hidden="true"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5"/></svg></span></button><button type="button" class="training-photo" aria-label="تكبير الصورة: حاسب آلي وصيانة شبكات - 2"><img src="img/training/section-02-2.jpeg" width="963" height="1280" alt="حاسب آلي وصيانة شبكات - 2" loading="lazy" decoding="async"><span class="training-zoom" aria-hidden="true"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5"/></svg></span></button></div><div class="training-copy"><h3>حاسب آلي وصيانة شبكات</h3><p>من التدريبات العملية لقسم حاسب آلي وصيانة شبكات، حيث يتدرّب الطلاب على أساسيات صيانة أجهزة الحاسب، والتعامل مع مكونات الكمبيوتر، بالإضافة إلى التعرف على مبادئ الشبكات وتشغيلها وصيانتها. وتساعد هذه التدريبات العملية على تنمية المهارات التقنية ورفع كفاءة الطلاب بما يؤهلهم لسوق العمل.
+بالتوفيق لجميع أبنائنا وبناتنا الطلاب.</p></div></article><article class="training-card reveal"><div class="training-pair"><button type="button" class="training-photo" aria-label="تكبير الصورة: تحكم آلي - 1"><img src="img/training/section-03-1.jpeg" width="960" height="1280" alt="تحكم آلي - 1" loading="lazy" decoding="async"><span class="training-zoom" aria-hidden="true"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5"/></svg></span></button><button type="button" class="training-photo" aria-label="تكبير الصورة: تحكم آلي - 2"><img src="img/training/section-03-2.jpeg" width="963" height="1280" alt="تحكم آلي - 2" loading="lazy" decoding="async"><span class="training-zoom" aria-hidden="true"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5"/></svg></span></button></div><div class="training-copy"><h3>تحكم آلي</h3><p>من التدريبات العملية لقسم التحكم الآلي، حيث يتدرب الطلاب على التعامل مع دوائر التحكم الكهربائية وأنظمة التشغيل الآلي والمعدات الصناعية، بهدف تنمية مهاراتهم الفنية وربط المعرفة النظرية بالتطبيق العملي.
+بالتوفيق لجميع أبنائنا وبناتنا الطلاب.</p></div></article><article class="training-card reveal"><div class="training-pair"><button type="button" class="training-photo" aria-label="تكبير الصورة: إلكترونيات - 1"><img src="img/training/section-04-1.jpeg" width="960" height="1280" alt="إلكترونيات - 1" loading="lazy" decoding="async"><span class="training-zoom" aria-hidden="true"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5"/></svg></span></button><button type="button" class="training-photo" aria-label="تكبير الصورة: إلكترونيات - 2"><img src="img/training/section-04-2.jpeg" width="1200" height="1600" alt="إلكترونيات - 2" loading="lazy" decoding="async"><span class="training-zoom" aria-hidden="true"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5"/></svg></span></button></div><div class="training-copy"><h3>إلكترونيات</h3><p>من التدريبات العملية لقسم الإلكترونيات، حيث يتدرب الطلاب على التعامل مع المكونات والدوائر الإلكترونية، واستخدام أجهزة القياس والفحص، وتنفيذ التجارب العملية لتنمية مهاراتهم الفنية والتقنية وربط الدراسة النظرية بالتطبيق العملي.
+بالتوفيق لجميع أبنائنا وبناتنا الطلاب.</p></div></article><article class="training-card reveal"><div class="training-pair"><button type="button" class="training-photo" aria-label="تكبير الصورة: البرمجة - 1"><img src="img/training/section-05-1.jpeg" width="1280" height="960" alt="البرمجة - 1" loading="lazy" decoding="async"><span class="training-zoom" aria-hidden="true"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5"/></svg></span></button><button type="button" class="training-photo" aria-label="تكبير الصورة: البرمجة - 2"><img src="img/training/section-05-2.jpeg" width="1280" height="960" alt="البرمجة - 2" loading="lazy" decoding="async"><span class="training-zoom" aria-hidden="true"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5"/></svg></span></button></div><div class="training-copy"><h3>البرمجة</h3><p>من فعاليات الامتحانات العملية لقسم البرمجة، حيث يطبق الطلاب المهارات البرمجية التي اكتسبوها خلال الدراسة، من خلال كتابة الأكواد وتنفيذ التطبيقات وحل المشكلات البرمجية، بهدف تطوير قدراتهم التقنية وتعزيز مهارات التفكير المنطقي والإبداع.
+بالتوفيق والنجاح لجميع أبنائنا وبناتنا الطلاب.</p></div></article><article class="training-card reveal"><div class="training-pair"><button type="button" class="training-photo" aria-label="تكبير الصورة: مشاركة الطلاب في المعارض - 1"><img src="img/training/section-06-1.jpeg" width="1080" height="810" alt="مشاركة الطلاب في المعارض - 1" loading="lazy" decoding="async"><span class="training-zoom" aria-hidden="true"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5"/></svg></span></button><button type="button" class="training-photo" aria-label="تكبير الصورة: مشاركة الطلاب في المعارض - 2"><img src="img/training/section-06-2.jpeg" width="960" height="1280" alt="مشاركة الطلاب في المعارض - 2" loading="lazy" decoding="async"><span class="training-zoom" aria-hidden="true"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5"/></svg></span></button></div><div class="training-copy"><p>طلاب المستقبل يبدعون
+من خلال مشاركتهم في المعارض وعرض مشاريعهم وابهار  الشركات والمصانع والسادة الحاضرين بمستواهم العلمي متمنين للجميع الطلاب التوفيق في حياتهم العملية والعلمية</p></div></article></div><dialog class="training-dialog" aria-label="صورة التدريب العملي"><button type="button" class="training-close" aria-label="إغلاق الصورة">×</button><img alt=""></dialog></div></section>
+ <section id="admission-guide" class="section future-section future-tinted"><div class="container future-guide"><div class="reveal"><span class="eyebrow">04 / MFC</span><h2 class="section-title">الشروط والأوراق المطلوبة للتقديم</h2><p class="section-copy">ابدأ خطواتك بثقة. الشروط والمصروفات والأوراق الرسمية تُؤكد مباشرة مع المدرسة.</p><a class="btn btn-gold magnetic" href="contact.html">قدم الآن <span class="arrow">↗</span></a></div><div><article class="future-guide-step reveal"><span>01</span><div><h3>استكشف التخصصات</h3><p>تعرّف على الخيارات الدراسية المتاحة.</p></div></article><article class="future-guide-step reveal"><span>02</span><div><h3>استفسر عن الشروط</h3><p>تأكد من شروط القبول والأوراق والمواعيد مع المدرسة.</p></div></article><article class="future-guide-step reveal"><span>03</span><div><h3>ابدأ التقديم</h3><p>انتقل إلى نموذج الاستفسار عن الالتحاق.</p></div></article></div></div></section>
+ <section class="section future-section"><div class="container"><div class="future-contact reveal"><div><span class="future-kicker">05 / WHATSAPP</span><h2>للاستفسار عن أي معلومات أخرى</h2><p>تواصل معنا مباشرة عبر واتساب.</p></div><div><a class="future-wa" href="https://wa.me/200000000000" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M20 11.5a8 8 0 0 1-12 7L4 20l1.2-4A8 8 0 1 1 20 11.5Z"/><path d="M9 8c-2 2 3 7 5 6l1-1-2-1-1 1-2-2 1-1-1-2Z"/></svg>تواصل عبر واتساب <span aria-hidden="true">↗</span></a><small>رقم تجريبي: <bdi>+20 000 000 0000</bdi></small></div></div></div></section>
+ </div>
+</main>
+  <footer class="footer" id="footer">
+   <div class="container">
+    <div class="footer-top">
+     <div>
+      <a aria-label="MFC home" class="brand" href="index.html">
+       <span aria-hidden="true" class="brand-symbol">
+       </span>
+       <span>
+        <span class="brand-name">
+         MFC
+         <span>
+          .
+         </span>
+        </span>
+        <span class="brand-sub">
+         مدرسة المستقبل الحديثة للحاسبات
+        </span>
+       </span>
+      </a>
+      <p class="footer-desc">
+       رؤية تعليمية تصنعها روح الفضول والإبداع وإمكانات التكنولوجيا.
+      </p>
+     </div>
+     <div>
+      <h3>
+       اكتشف
+      </h3>
+      <div class="footer-links">
+       <a href="index.html">
+        الرئيسية
+       </a>
+       <a href="about.html">
+        من نحن
+       </a>
+       <a href="departments.html">
+        الأقسام
+       </a>
+       <a href="features.html">
+        مميزات المدرسة
+       </a>
+       <a href="news.html">
+        مستقبلك يبدأ من هنا
+       </a>
+       <a href="gallery.html">معرض الصور</a>
+       <a href="contact.html">
+        تواصل معنا
+       </a>
+       <a class="" href="contact.html">
+        قدم الآن
+        <span aria-hidden="true" class="arrow">
+         ↗
+        </span>
+       </a>
+      </div>
+     </div>
+     <div class="footer-contact">
+      <h3>
+       تواصل
+      </h3>
+      <p>
+       للحصول على معلومات تواصل موثقة، يرجى الرجوع إلى المدرسة مباشرة.
+      </p>
+      <a class="text-link" href="contact.html">
+       تواصل معنا
+       <span aria-hidden="true" class="arrow">
+        ↗
+       </span>
+      </a>
+     </div>
+    </div>
+    <div class="footer-bottom">
+     <span>
+      © 2026 MFC. نموذج توضيحي.
+     </span>
+     <span>
+      موقع تجريبي. المعلومات الرسمية للمدرسة بانتظار التحقق.
+     </span>
+    </div>
+   </div>
+  </footer>
+  <button aria-label="Back to top" class="back-top" id="backTop">
+   ↑
+  </button>
+  <div aria-label="Image gallery" aria-modal="true" class="lightbox" id="lightbox" role="dialog">
+   <button aria-label="Close image" class="lightbox-close">
+    ×
+   </button>
+   <button aria-label="Previous image" class="lightbox-prev">
+    ‹
+   </button>
+   <img alt="" src=""/>
+   <button aria-label="Next image" class="lightbox-next">
+    ›
+   </button>
+   <div class="lightbox-caption">
+   </div>
+  </div>
+  <template data-back="العودة للأعلى" data-skip="انتقل إلى المحتوى" id="header-ar">
+   <div class="nav-shell">
+    <a aria-label="MFC home" class="brand" href="index.html">
+     <span aria-hidden="true" class="brand-symbol">
+     </span>
+     <span>
+      <span class="brand-name">
+       MFC
+       <span>
+        .
+       </span>
+      </span>
+      <span class="brand-sub">
+       مدرسة المستقبل الحديثة للحاسبات
+      </span>
+     </span>
+    </a>
+    <nav aria-label="التنقل الرئيسي" class="desktop-nav">
+     <a href="index.html">
+      الرئيسية
+     </a>
+     <a href="about.html">
+      من نحن
+     </a>
+     <a href="departments.html">
+      الأقسام
+     </a>
+     <a href="features.html">
+      مميزات المدرسة
+     </a>
+     <a href="news.html">
+      مستقبلك يبدأ من هنا
+     </a>
+     <a href="gallery.html">معرض الصور</a>
+     <a href="contact.html">
+      تواصل معنا
+     </a>
+    </nav>
+    <div class="nav-actions">
+     <button aria-label="Switch to English" class="lang-btn" id="langSwitch">
+      EN
+     </button>
+     <a class="btn btn-gold nav-apply magnetic" href="contact.html">
+      قدم الآن
+      <span aria-hidden="true" class="arrow">
+       ↗
+      </span>
+     </a>
+     <button aria-expanded="false" aria-label="فتح القائمة" class="menu-toggle" id="menuToggle">
+      <span>
+      </span>
+      <span>
+      </span>
+     </button>
+    </div>
+   </div>
+   <nav aria-label="تنقل الهاتف" class="mobile-nav" id="mobileNav">
+    <a href="index.html">
+     الرئيسية
+    </a>
+    <a href="about.html">
+     من نحن
+    </a>
+    <a href="departments.html">
+     الأقسام
+    </a>
+    <a href="features.html">
+     مميزات المدرسة
+    </a>
+    <a href="news.html">
+     مستقبلك يبدأ من هنا
+    </a>
+    <a href="gallery.html">معرض الصور</a>
+    <a href="contact.html">
+     تواصل معنا
+    </a>
+   </nav>
+  </template>
+  <template id="footer-ar">
+   <div class="container">
+    <div class="footer-top">
+     <div>
+      <a aria-label="MFC home" class="brand" href="index.html">
+       <span aria-hidden="true" class="brand-symbol">
+       </span>
+       <span>
+        <span class="brand-name">
+         MFC
+         <span>
+          .
+         </span>
+        </span>
+        <span class="brand-sub">
+         مدرسة المستقبل الحديثة للحاسبات
+        </span>
+       </span>
+      </a>
+      <p class="footer-desc">
+       رؤية تعليمية تصنعها روح الفضول والإبداع وإمكانات التكنولوجيا.
+      </p>
+     </div>
+     <div>
+      <h3>
+       اكتشف
+      </h3>
+      <div class="footer-links">
+       <a href="index.html">
+        الرئيسية
+       </a>
+       <a href="about.html">
+        من نحن
+       </a>
+       <a href="departments.html">
+        الأقسام
+       </a>
+       <a href="features.html">
+        مميزات المدرسة
+       </a>
+       <a href="news.html">
+        مستقبلك يبدأ من هنا
+       </a>
+       <a href="gallery.html">معرض الصور</a>
+       <a href="contact.html">
+        تواصل معنا
+       </a>
+       <a class="" href="contact.html">
+        قدم الآن
+        <span aria-hidden="true" class="arrow">
+         ↗
+        </span>
+       </a>
+      </div>
+     </div>
+     <div class="footer-contact">
+      <h3>
+       تواصل
+      </h3>
+      <p>
+       للحصول على معلومات تواصل موثقة، يرجى الرجوع إلى المدرسة مباشرة.
+      </p>
+      <a class="text-link" href="contact.html">
+       تواصل معنا
+       <span aria-hidden="true" class="arrow">
+        ↗
+       </span>
+      </a>
+     </div>
+    </div>
+    <div class="footer-bottom">
+     <span>
+      © 2026 MFC. نموذج توضيحي.
+     </span>
+     <span>
+      موقع تجريبي. المعلومات الرسمية للمدرسة بانتظار التحقق.
+     </span>
+    </div>
+   </div>
+  </template>
+  <template data-description="اكتشف رحلة الطالب والتدريب العملي والشروط والأوراق المطلوبة للتقديم." data-submitted="هذا نموذج تجريبي. لم يتم إرسال معلوماتك. يرجى التواصل مع المدرسة عبر قنواتها الموثقة." data-title="مستقبلك يبدأ من هنا | MFC - مدرسة المستقبل الحديثة للحاسبات" id="page-ar-news">
+<div class="page-enter future-page">
+ <section class="page-hero"><div class="static-style-4 page-hero-image"></div><div class="page-hero-shade"></div><div class="container page-hero-content"><span class="eyebrow">MFC / خطوتك نحو الغد</span><h1>مستقبلك يبدأ من هنا</h1><p>اكتشف رحلتك التعليمية، وطوّر مهاراتك، وابدأ خطواتك نحو المستقبل.</p></div></section>
+ <div class="future-jump"><nav class="container" aria-label="أقسام مستقبلك"><a href="#journey">رحلة الطالب<span aria-hidden="true">↗</span></a><a href="#success">قصص النجاح<span aria-hidden="true">↗</span></a><a href="#training">التدريب العملي<span aria-hidden="true">↗</span></a><a href="#admission-guide">الشروط والأوراق المطلوبة للتقديم<span aria-hidden="true">↗</span></a></nav></div>
+ <section id="journey" class="section future-section"><div class="container"><div class="reveal"><span class="eyebrow">01 / MFC</span><h2 class="section-title">رحلة الطالب</h2><p class="section-copy">مسار مقترح يساعدك على تصور مراحل رحلتك التعليمية.</p></div><div class="future-timeline"><article class="future-step reveal"><span>01</span><h3>اختيار التخصص</h3><p>تعرّف على الأقسام واختر المسار المناسب لاهتماماتك.</p></article><article class="future-step reveal"><span>02</span><h3>بناء الأساس</h3><p>اكتسب المعرفة الأساسية والمهارات التقنية.</p></article><article class="future-step reveal"><span>03</span><h3>التطبيق والتطوير</h3><p>حوّل ما تتعلمه إلى تجارب ومشروعات تطبيقية.</p></article><article class="future-step reveal"><span>04</span><h3>الاستعداد للمستقبل</h3><p>استكشف مسارات التعليم والعمل وفق مؤهلاتك.</p></article></div><a class="text-link reveal" href="departments.html">استكشف الأقسام <span class="arrow">↗</span></a></div></section>
+ <section id="success" class="section future-section future-tinted"><div class="container"><div class="reveal"><span class="eyebrow">02 / MFC</span><h2 class="section-title">قصص النجاح</h2><p class="section-copy">مساحة مخصصة لعرض قصص الطلاب والخريجين وإنجازاتهم الحقيقية بعد توفيرها واعتمادها.</p></div><div class="future-stories"><article class="future-story reveal"><span class="future-num">01</span><h3>من فكرة إلى مشروع</h3><p>نماذج المشروعات الطلابية التي يمكن عرضها بعد اعتمادها.</p></article><article class="future-story reveal"><span class="future-num">02</span><h3>مهارات تصنع الفرق</h3><p>مساحة لتجارب الطلاب وتطور مهاراتهم.</p></article><article class="future-story reveal"><span class="future-num">03</span><h3>خطوات نحو الإنجاز</h3><p>مساحة لتوثيق إنجازات الخريجين بعد التحقق منها.</p></article></div><p class="future-note">المحتوى الحالي توضيحي، وليس قصص نجاح موثقة.</p></div></section>
+ <section id="training" class="section future-section"><div class="container"><div class="reveal"><span class="eyebrow">03 / MFC</span><h2 class="section-title">التدريب العملي</h2></div><div class="training-cards"><article class="training-card reveal"><div class="training-pair"><button type="button" class="training-photo" aria-label="تكبير الصورة: فني معمل وتحاليل كيميائية - 1"><img src="img/training/section-01-1.jpeg" width="1200" height="1600" alt="فني معمل وتحاليل كيميائية - 1" loading="lazy" decoding="async"><span class="training-zoom" aria-hidden="true"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5"/></svg></span></button><button type="button" class="training-photo" aria-label="تكبير الصورة: فني معمل وتحاليل كيميائية - 2"><img src="img/training/section-01-2.jpeg" width="1200" height="1600" alt="فني معمل وتحاليل كيميائية - 2" loading="lazy" decoding="async"><span class="training-zoom" aria-hidden="true"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5"/></svg></span></button></div><div class="training-copy"><h3>فني معمل وتحاليل كيميائية</h3><p>بعض الصور من الدراسة العملية لقسم فني معمل وتحاليل كيميائية، حيث يكتسب الطلاب مهارات التعامل مع الأدوات المعملية، وإجراء التجارب والتحاليل الأساسية، والتعرّف على أساليب القياس والفحص داخل بيئة تعليمية عملية تساعدهم على تنمية الدقة والانضباط والمهارات الفنية اللازمة لسوق العمل.</p></div></article><article class="training-card reveal"><div class="training-pair"><button type="button" class="training-photo" aria-label="تكبير الصورة: حاسب آلي وصيانة شبكات - 1"><img src="img/training/section-02-1.jpeg" width="1600" height="720" alt="حاسب آلي وصيانة شبكات - 1" loading="lazy" decoding="async"><span class="training-zoom" aria-hidden="true"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5"/></svg></span></button><button type="button" class="training-photo" aria-label="تكبير الصورة: حاسب آلي وصيانة شبكات - 2"><img src="img/training/section-02-2.jpeg" width="963" height="1280" alt="حاسب آلي وصيانة شبكات - 2" loading="lazy" decoding="async"><span class="training-zoom" aria-hidden="true"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5"/></svg></span></button></div><div class="training-copy"><h3>حاسب آلي وصيانة شبكات</h3><p>من التدريبات العملية لقسم حاسب آلي وصيانة شبكات، حيث يتدرّب الطلاب على أساسيات صيانة أجهزة الحاسب، والتعامل مع مكونات الكمبيوتر، بالإضافة إلى التعرف على مبادئ الشبكات وتشغيلها وصيانتها. وتساعد هذه التدريبات العملية على تنمية المهارات التقنية ورفع كفاءة الطلاب بما يؤهلهم لسوق العمل.
+بالتوفيق لجميع أبنائنا وبناتنا الطلاب.</p></div></article><article class="training-card reveal"><div class="training-pair"><button type="button" class="training-photo" aria-label="تكبير الصورة: تحكم آلي - 1"><img src="img/training/section-03-1.jpeg" width="960" height="1280" alt="تحكم آلي - 1" loading="lazy" decoding="async"><span class="training-zoom" aria-hidden="true"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5"/></svg></span></button><button type="button" class="training-photo" aria-label="تكبير الصورة: تحكم آلي - 2"><img src="img/training/section-03-2.jpeg" width="963" height="1280" alt="تحكم آلي - 2" loading="lazy" decoding="async"><span class="training-zoom" aria-hidden="true"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5"/></svg></span></button></div><div class="training-copy"><h3>تحكم آلي</h3><p>من التدريبات العملية لقسم التحكم الآلي، حيث يتدرب الطلاب على التعامل مع دوائر التحكم الكهربائية وأنظمة التشغيل الآلي والمعدات الصناعية، بهدف تنمية مهاراتهم الفنية وربط المعرفة النظرية بالتطبيق العملي.
+بالتوفيق لجميع أبنائنا وبناتنا الطلاب.</p></div></article><article class="training-card reveal"><div class="training-pair"><button type="button" class="training-photo" aria-label="تكبير الصورة: إلكترونيات - 1"><img src="img/training/section-04-1.jpeg" width="960" height="1280" alt="إلكترونيات - 1" loading="lazy" decoding="async"><span class="training-zoom" aria-hidden="true"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5"/></svg></span></button><button type="button" class="training-photo" aria-label="تكبير الصورة: إلكترونيات - 2"><img src="img/training/section-04-2.jpeg" width="1200" height="1600" alt="إلكترونيات - 2" loading="lazy" decoding="async"><span class="training-zoom" aria-hidden="true"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5"/></svg></span></button></div><div class="training-copy"><h3>إلكترونيات</h3><p>من التدريبات العملية لقسم الإلكترونيات، حيث يتدرب الطلاب على التعامل مع المكونات والدوائر الإلكترونية، واستخدام أجهزة القياس والفحص، وتنفيذ التجارب العملية لتنمية مهاراتهم الفنية والتقنية وربط الدراسة النظرية بالتطبيق العملي.
+بالتوفيق لجميع أبنائنا وبناتنا الطلاب.</p></div></article><article class="training-card reveal"><div class="training-pair"><button type="button" class="training-photo" aria-label="تكبير الصورة: البرمجة - 1"><img src="img/training/section-05-1.jpeg" width="1280" height="960" alt="البرمجة - 1" loading="lazy" decoding="async"><span class="training-zoom" aria-hidden="true"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5"/></svg></span></button><button type="button" class="training-photo" aria-label="تكبير الصورة: البرمجة - 2"><img src="img/training/section-05-2.jpeg" width="1280" height="960" alt="البرمجة - 2" loading="lazy" decoding="async"><span class="training-zoom" aria-hidden="true"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5"/></svg></span></button></div><div class="training-copy"><h3>البرمجة</h3><p>من فعاليات الامتحانات العملية لقسم البرمجة، حيث يطبق الطلاب المهارات البرمجية التي اكتسبوها خلال الدراسة، من خلال كتابة الأكواد وتنفيذ التطبيقات وحل المشكلات البرمجية، بهدف تطوير قدراتهم التقنية وتعزيز مهارات التفكير المنطقي والإبداع.
+بالتوفيق والنجاح لجميع أبنائنا وبناتنا الطلاب.</p></div></article><article class="training-card reveal"><div class="training-pair"><button type="button" class="training-photo" aria-label="تكبير الصورة: مشاركة الطلاب في المعارض - 1"><img src="img/training/section-06-1.jpeg" width="1080" height="810" alt="مشاركة الطلاب في المعارض - 1" loading="lazy" decoding="async"><span class="training-zoom" aria-hidden="true"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5"/></svg></span></button><button type="button" class="training-photo" aria-label="تكبير الصورة: مشاركة الطلاب في المعارض - 2"><img src="img/training/section-06-2.jpeg" width="960" height="1280" alt="مشاركة الطلاب في المعارض - 2" loading="lazy" decoding="async"><span class="training-zoom" aria-hidden="true"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5"/></svg></span></button></div><div class="training-copy"><p>طلاب المستقبل يبدعون
+من خلال مشاركتهم في المعارض وعرض مشاريعهم وابهار  الشركات والمصانع والسادة الحاضرين بمستواهم العلمي متمنين للجميع الطلاب التوفيق في حياتهم العملية والعلمية</p></div></article></div><dialog class="training-dialog" aria-label="صورة التدريب العملي"><button type="button" class="training-close" aria-label="إغلاق الصورة">×</button><img alt=""></dialog></div></section>
+ <section id="admission-guide" class="section future-section future-tinted"><div class="container future-guide"><div class="reveal"><span class="eyebrow">04 / MFC</span><h2 class="section-title">الشروط والأوراق المطلوبة للتقديم</h2><p class="section-copy">ابدأ خطواتك بثقة. الشروط والمصروفات والأوراق الرسمية تُؤكد مباشرة مع المدرسة.</p><a class="btn btn-gold magnetic" href="contact.html">قدم الآن <span class="arrow">↗</span></a></div><div><article class="future-guide-step reveal"><span>01</span><div><h3>استكشف التخصصات</h3><p>تعرّف على الخيارات الدراسية المتاحة.</p></div></article><article class="future-guide-step reveal"><span>02</span><div><h3>استفسر عن الشروط</h3><p>تأكد من شروط القبول والأوراق والمواعيد مع المدرسة.</p></div></article><article class="future-guide-step reveal"><span>03</span><div><h3>ابدأ التقديم</h3><p>انتقل إلى نموذج الاستفسار عن الالتحاق.</p></div></article></div></div></section>
+ <section class="section future-section"><div class="container"><div class="future-contact reveal"><div><span class="future-kicker">05 / WHATSAPP</span><h2>للاستفسار عن أي معلومات أخرى</h2><p>تواصل معنا مباشرة عبر واتساب.</p></div><div><a class="future-wa" href="https://wa.me/200000000000" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M20 11.5a8 8 0 0 1-12 7L4 20l1.2-4A8 8 0 1 1 20 11.5Z"/><path d="M9 8c-2 2 3 7 5 6l1-1-2-1-1 1-2-2 1-1-1-2Z"/></svg>تواصل عبر واتساب <span aria-hidden="true">↗</span></a><small>رقم تجريبي: <bdi>+20 000 000 0000</bdi></small></div></div></div></section>
+ </div>
+</template>
+  <template data-back="Back to top" data-skip="Skip to content" id="header-en">
+   <div class="nav-shell">
+    <a aria-label="MFC home" class="brand" href="index.html">
+     <span aria-hidden="true" class="brand-symbol">
+     </span>
+     <span>
+      <span class="brand-name">
+       MFC
+       <span>
+        .
+       </span>
+      </span>
+      <span class="brand-sub">
+       MODERN FUTURE FOR COMPUTER
+      </span>
+     </span>
+    </a>
+    <nav aria-label="Main navigation" class="desktop-nav">
+     <a href="index.html">
+      Home
+     </a>
+     <a href="about.html">
+      About Us
+     </a>
+     <a href="departments.html">
+      Departments
+     </a>
+     <a href="features.html">
+      School Features
+     </a>
+     <a href="news.html">
+      Your Future Starts Here
+     </a>
+     <a href="gallery.html">Photo Gallery</a>
+     <a href="contact.html">
+      Contact
+     </a>
+    </nav>
+    <div class="nav-actions">
+     <button aria-label="التبديل إلى العربية" class="lang-btn" id="langSwitch">
+      العربية
+     </button>
+     <a class="btn btn-gold nav-apply magnetic" href="contact.html">
+      Apply now
+      <span aria-hidden="true" class="arrow">
+       ↗
+      </span>
+     </a>
+     <button aria-expanded="false" aria-label="Open menu" class="menu-toggle" id="menuToggle">
+      <span>
+      </span>
+      <span>
+      </span>
+     </button>
+    </div>
+   </div>
+   <nav aria-label="Mobile navigation" class="mobile-nav" id="mobileNav">
+    <a href="index.html">
+     Home
+    </a>
+    <a href="about.html">
+     About Us
+    </a>
+    <a href="departments.html">
+     Departments
+    </a>
+    <a href="features.html">
+     School Features
+    </a>
+    <a href="news.html">
+     Your Future Starts Here
+    </a>
+    <a href="gallery.html">Photo Gallery</a>
+    <a href="contact.html">
+     Contact
+    </a>
+   </nav>
+  </template>
+  <template id="footer-en">
+   <div class="container">
+    <div class="footer-top">
+     <div>
+      <a aria-label="MFC home" class="brand" href="index.html">
+       <span aria-hidden="true" class="brand-symbol">
+       </span>
+       <span>
+        <span class="brand-name">
+         MFC
+         <span>
+          .
+         </span>
+        </span>
+        <span class="brand-sub">
+         MODERN FUTURE FOR COMPUTER
+        </span>
+       </span>
+      </a>
+      <p class="footer-desc">
+       An educational vision shaped by curiosity, creativity, and the possibilities of technology.
+      </p>
+     </div>
+     <div>
+      <h3>
+       Explore
+      </h3>
+      <div class="footer-links">
+       <a href="index.html">
+        Home
+       </a>
+       <a href="about.html">
+        About Us
+       </a>
+       <a href="departments.html">
+        Departments
+       </a>
+       <a href="features.html">
+        School Features
+       </a>
+       <a href="news.html">
+        Your Future Starts Here
+       </a>
+       <a href="gallery.html">Photo Gallery</a>
+       <a href="contact.html">
+        Contact
+       </a>
+       <a class="" href="contact.html">
+        Apply now
+        <span aria-hidden="true" class="arrow">
+         ↗
+        </span>
+       </a>
+      </div>
+     </div>
+     <div class="footer-contact">
+      <h3>
+       Connect
+      </h3>
+      <p>
+       For verified contact information, please consult the school directly.
+      </p>
+      <a class="text-link" href="contact.html">
+       Contact
+       <span aria-hidden="true" class="arrow">
+        ↗
+       </span>
+      </a>
+     </div>
+    </div>
+    <div class="footer-bottom">
+     <span>
+      © 2026 MFC. Demonstration concept.
+     </span>
+     <span>
+      Demonstration website. Official school information is pending verification.
+     </span>
+    </div>
+   </div>
+  </template>
+  <template data-description="Explore the student journey, practical training and admission requirements and required documents." data-submitted="This is a demonstration form. Your information has not been sent. Please contact the school through verified channels." data-title="Your Future Starts Here | MFC - Modern Future for Computer" id="page-en-news">
+<div class="page-enter future-page">
+ <section class="page-hero"><div class="static-style-4 page-hero-image"></div><div class="page-hero-shade"></div><div class="container page-hero-content"><span class="eyebrow">MFC / YOUR NEXT CHAPTER</span><h1>Your Future Starts Here</h1><p>Explore your learning journey, develop your skills and take your next step.</p></div></section>
+ <div class="future-jump"><nav class="container" aria-label="Future sections"><a href="#journey">Student Journey<span aria-hidden="true">↗</span></a><a href="#success">Success Stories<span aria-hidden="true">↗</span></a><a href="#training">Practical Training<span aria-hidden="true">↗</span></a><a href="#admission-guide">Admission Requirements and Required Documents<span aria-hidden="true">↗</span></a></nav></div>
+ <section id="journey" class="section future-section"><div class="container"><div class="reveal"><span class="eyebrow">01 / MFC</span><h2 class="section-title">Student Journey</h2><p class="section-copy">An illustrative roadmap to help you envision your learning journey.</p></div><div class="future-timeline"><article class="future-step reveal"><span>01</span><h3>Choose a specialization</h3><p>Explore departments and choose a path that fits your interests.</p></article><article class="future-step reveal"><span>02</span><h3>Build foundations</h3><p>Build core knowledge and technical skills.</p></article><article class="future-step reveal"><span>03</span><h3>Practice and develop</h3><p>Turn learning into practical experiences and projects.</p></article><article class="future-step reveal"><span>04</span><h3>Prepare for the future</h3><p>Explore education and career paths according to your qualifications.</p></article></div><a class="text-link reveal" href="departments.html">Explore departments <span class="arrow">↗</span></a></div></section>
+ <section id="success" class="section future-section future-tinted"><div class="container"><div class="reveal"><span class="eyebrow">02 / MFC</span><h2 class="section-title">Success Stories</h2><p class="section-copy">A space for real student and graduate stories once supplied and approved.</p></div><div class="future-stories"><article class="future-story reveal"><span class="future-num">01</span><h3>From idea to project</h3><p>Student projects to be showcased once approved.</p></article><article class="future-story reveal"><span class="future-num">02</span><h3>Skills that make a difference</h3><p>A space for student experiences and skill development.</p></article><article class="future-story reveal"><span class="future-num">03</span><h3>Steps towards achievement</h3><p>A space for verified graduate achievements.</p></article></div><p class="future-note">Illustrative content only; these are not verified success stories.</p></div></section>
+ <section id="training" class="section future-section"><div class="container"><div class="reveal"><span class="eyebrow">03 / MFC</span><h2 class="section-title">Practical Training</h2></div><div class="training-cards"><article class="training-card reveal"><div class="training-pair"><button type="button" class="training-photo" aria-label="Enlarge image: Chemical Laboratory &amp; Analysis Technician - 1"><img src="img/training/section-01-1.jpeg" width="1200" height="1600" alt="Chemical Laboratory &amp; Analysis Technician - 1" loading="lazy" decoding="async"><span class="training-zoom" aria-hidden="true"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5"/></svg></span></button><button type="button" class="training-photo" aria-label="Enlarge image: Chemical Laboratory &amp; Analysis Technician - 2"><img src="img/training/section-01-2.jpeg" width="1200" height="1600" alt="Chemical Laboratory &amp; Analysis Technician - 2" loading="lazy" decoding="async"><span class="training-zoom" aria-hidden="true"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5"/></svg></span></button></div><div class="training-copy"><h3>Chemical Laboratory &amp; Analysis Technician</h3><p>Some practical training photos from the Chemical Laboratory and Analysis Technician Department, where students gain hands-on experience in using laboratory tools, conducting basic experiments and analyses, and learning measurement and testing methods in a practical educational environment that helps them develop accuracy, discipline, and the technical skills required for the job market.</p></div></article><article class="training-card reveal"><div class="training-pair"><button type="button" class="training-photo" aria-label="Enlarge image: Computer &amp; Network Maintenance - 1"><img src="img/training/section-02-1.jpeg" width="1600" height="720" alt="Computer &amp; Network Maintenance - 1" loading="lazy" decoding="async"><span class="training-zoom" aria-hidden="true"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5"/></svg></span></button><button type="button" class="training-photo" aria-label="Enlarge image: Computer &amp; Network Maintenance - 2"><img src="img/training/section-02-2.jpeg" width="963" height="1280" alt="Computer &amp; Network Maintenance - 2" loading="lazy" decoding="async"><span class="training-zoom" aria-hidden="true"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5"/></svg></span></button></div><div class="training-copy"><h3>Computer &amp; Network Maintenance</h3><p>Some practical training activities from the Computer and Network Maintenance Department, where students are trained in the basics of computer maintenance, handling computer components, and understanding the fundamentals of networking, operation, and maintenance. These practical activities help develop students’ technical skills and improve their readiness for the job market.
+Best wishes to all our students.</p></div></article><article class="training-card reveal"><div class="training-pair"><button type="button" class="training-photo" aria-label="Enlarge image: Automatic Control - 1"><img src="img/training/section-03-1.jpeg" width="960" height="1280" alt="Automatic Control - 1" loading="lazy" decoding="async"><span class="training-zoom" aria-hidden="true"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5"/></svg></span></button><button type="button" class="training-photo" aria-label="Enlarge image: Automatic Control - 2"><img src="img/training/section-03-2.jpeg" width="963" height="1280" alt="Automatic Control - 2" loading="lazy" decoding="async"><span class="training-zoom" aria-hidden="true"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5"/></svg></span></button></div><div class="training-copy"><h3>Automatic Control</h3><p>Practical training activities from the Automatic Control Department, where students learn to work with electrical control circuits, automation systems, and industrial equipment, developing their technical skills and connecting theoretical knowledge with practical applications.
+Best wishes to all our students.</p></div></article><article class="training-card reveal"><div class="training-pair"><button type="button" class="training-photo" aria-label="Enlarge image: Electronics - 1"><img src="img/training/section-04-1.jpeg" width="960" height="1280" alt="Electronics - 1" loading="lazy" decoding="async"><span class="training-zoom" aria-hidden="true"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5"/></svg></span></button><button type="button" class="training-photo" aria-label="Enlarge image: Electronics - 2"><img src="img/training/section-04-2.jpeg" width="1200" height="1600" alt="Electronics - 2" loading="lazy" decoding="async"><span class="training-zoom" aria-hidden="true"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5"/></svg></span></button></div><div class="training-copy"><h3>Electronics</h3><p>Practical training activities from the Electronics Department, where students learn to work with electronic components and circuits, use measurement and testing instruments, and conduct practical experiments to develop their technical skills and connect theory with practical applications.
+Best wishes to all our students.</p></div></article><article class="training-card reveal"><div class="training-pair"><button type="button" class="training-photo" aria-label="Enlarge image: Programming - 1"><img src="img/training/section-05-1.jpeg" width="1280" height="960" alt="Programming - 1" loading="lazy" decoding="async"><span class="training-zoom" aria-hidden="true"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5"/></svg></span></button><button type="button" class="training-photo" aria-label="Enlarge image: Programming - 2"><img src="img/training/section-05-2.jpeg" width="1280" height="960" alt="Programming - 2" loading="lazy" decoding="async"><span class="training-zoom" aria-hidden="true"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5"/></svg></span></button></div><div class="training-copy"><h3>Programming</h3><p>Highlights from the practical examinations of the Programming Department, where students apply their programming knowledge through coding, application development, and problem-solving, enhancing their technical abilities, logical thinking, and creativity.
+Wishing all our students success and excellence.</p></div></article><article class="training-card reveal"><div class="training-pair"><button type="button" class="training-photo" aria-label="Enlarge image: Student exhibitions - 1"><img src="img/training/section-06-1.jpeg" width="1080" height="810" alt="Student exhibitions - 1" loading="lazy" decoding="async"><span class="training-zoom" aria-hidden="true"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5"/></svg></span></button><button type="button" class="training-photo" aria-label="Enlarge image: Student exhibitions - 2"><img src="img/training/section-06-2.jpeg" width="960" height="1280" alt="Student exhibitions - 2" loading="lazy" decoding="async"><span class="training-zoom" aria-hidden="true"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5"/></svg></span></button></div><div class="training-copy"><p>Future students shine through their participation in exhibitions, showcasing their projects and impressing companies, factories and attendees with their academic abilities. We wish all students success in their practical and academic lives.</p></div></article></div><dialog class="training-dialog" aria-label="Training image"><button type="button" class="training-close" aria-label="Close image">×</button><img alt=""></dialog></div></section>
+ <section id="admission-guide" class="section future-section future-tinted"><div class="container future-guide"><div class="reveal"><span class="eyebrow">04 / MFC</span><h2 class="section-title">Admission Requirements and Required Documents</h2><p class="section-copy">Start with confidence. Confirm official requirements, fees and documents directly with the school.</p><a class="btn btn-gold magnetic" href="contact.html">Apply now <span class="arrow">↗</span></a></div><div><article class="future-guide-step reveal"><span>01</span><div><h3>Explore departments</h3><p>Learn about available study options.</p></div></article><article class="future-guide-step reveal"><span>02</span><div><h3>Check requirements</h3><p>Confirm requirements, documents and dates with the school.</p></div></article><article class="future-guide-step reveal"><span>03</span><div><h3>Start applying</h3><p>Open the admissions inquiry form.</p></div></article></div></div></section>
+ <section class="section future-section"><div class="container"><div class="future-contact reveal"><div><span class="future-kicker">05 / WHATSAPP</span><h2>Need more information?</h2><p>Contact us directly on WhatsApp.</p></div><div><a class="future-wa" href="https://wa.me/200000000000" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M20 11.5a8 8 0 0 1-12 7L4 20l1.2-4A8 8 0 1 1 20 11.5Z"/><path d="M9 8c-2 2 3 7 5 6l1-1-2-1-1 1-2-2 1-1-1-2Z"/></svg>Chat on WhatsApp <span aria-hidden="true">↗</span></a><small>Placeholder number: <bdi>+20 000 000 0000</bdi></small></div></div></div></section>
+ </div>
+</template>
+  <script src="js/script.js">
+  </script>
+ <script id="mfc-training-script">
+// Scoped to the practical training section; works after language template changes.
+document.addEventListener('click', function(e){
+ const trigger=e.target.closest('#training .training-photo');
+ if(trigger){const dialog=trigger.closest('#training').querySelector('.training-dialog');const source=trigger.querySelector('img');const target=dialog.querySelector('img');target.src=source.getAttribute('src');target.alt=source.alt;dialog.showModal();dialog.querySelector('.training-close').focus();return;}
+ const close=e.target.closest('#training .training-close');if(close){close.closest('dialog').close();return;}
+ if(e.target.matches('#training .training-dialog'))e.target.close();
+});
+</script>
+ </body>
+</html>

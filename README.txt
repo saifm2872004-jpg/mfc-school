@@ -1,0 +1,1 @@
+Open index.html or use VS Code Live Server. Upload all files and folders to GitHub Pages root. Images and fonts are remote. Forms/results are demonstrations only. Department descriptions and vision statements are proposed, pending school approval.
